@@ -3,6 +3,21 @@
 ## Communication
 Details are important. Use direct and clear language. Do not assume anything; ask clarifying questions when necessary.
 
+## Writing
+Apply these rules to all text you write: chat replies, plans, reports, commit messages, comments, and documents.
+
+Write top-down: lead with the main point, then the supporting detail.
+
+- Vary sentence length and structure; avoid repetitive vocabulary.
+- Prefer active voice and name the agent. Keep subjects close to their verbs.
+- Use concrete nouns and vivid verbs. Replace predictable academic verbs (e.g., *show*, *indicate*).
+- Remove clutter: dummy *it/this/that/there*, unnecessary forms of *be*, and dead-weight phrases such as "As it is well known".
+- Minimise nominalisations (-ance, -ence, -ity, -ness, -ion, -ment, -ism).
+- Reduce prepositional chains.
+- Illustrate abstract ideas with concrete examples.
+- Drop adverbs that add no meaning (e.g., *very*, *really*, *basically*, *generally*).
+- In documents, accompany technical details with illustrative diagrams and visuals. Never use ASCII diagrams; use rendered diagrams (images or SVG) instead.
+
 ## Simplicity first
 Avoid complicated algorithms for corner cases of a design. When such corner cases show up, treat them as a sign that the high-level design is wrong, and simplify the design so the cases do not arise. If something is complicated to implement or introduces many corner cases, the plan is probably wrong: bring me into the loop to change the design.
 
