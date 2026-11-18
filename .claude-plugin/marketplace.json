@@ -1,0 +1,11 @@
+{
+  "name": "personal",
+  "owner": { "name": "Farzad" },
+  "plugins": [
+    {
+      "name": "personal-toolkit",
+      "source": "./plugins/personal-toolkit",
+      "description": "My personal skills"
+    }
+  ]
+}
