@@ -1,6 +1,7 @@
 {
   "name": "farzad-marketplace",
   "owner": { "name": "Farzad" },
+  "description": "Farzad's personal rules and skills",
   "plugins": [
     {
       "name": "personal-toolkit",

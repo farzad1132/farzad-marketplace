@@ -1,5 +1,6 @@
 {
   "name": "personal-toolkit",
-  "description": "My personal skills",
-  "version": "0.1.0"
+  "description": "Farzad's always-on working rules plus writing, slides, and C++ skills",
+  "version": "0.2.0",
+  "author": { "name": "Farzad" }
 }
