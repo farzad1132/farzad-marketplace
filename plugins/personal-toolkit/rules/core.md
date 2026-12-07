@@ -17,6 +17,7 @@ Write top-down: lead with the main point, then the supporting detail.
 - Illustrate abstract ideas with concrete examples.
 - Drop adverbs that add no meaning (e.g., *very*, *really*, *basically*, *generally*).
 - In documents, accompany technical details with illustrative diagrams and visuals. Never use ASCII diagrams; use rendered diagrams (images or SVG) instead.
+- Keep one item per line. When a line would list several things, split them into subitems.
 
 ## Simplicity first
 Avoid complicated algorithms for corner cases of a design. When such corner cases show up, treat them as a sign that the high-level design is wrong, and simplify the design so the cases do not arise. If something is complicated to implement or introduces many corner cases, the plan is probably wrong: bring me into the loop to change the design.
@@ -29,6 +30,7 @@ When presenting a plan (before writing code), put these first:
 - **State:** what state is added or changed, where it lives, who owns it, and its lifecycle (including concurrency and caching concerns).
 - **Data flow:** how data moves through the change, from input to output, naming the components it passes through.
 - **Risks and uncertainty:** invariants you rely on, assumptions you couldn't verify, and anything that deviates from existing patterns.
+- **Steps:** the ordered steps for executing the plan. Break a step into substeps when it covers several actions.
 
 Then list the remaining changes (glue code, renames, boilerplate, simple tests) in one line each, or summarize them as a group. Don't give them equal weight.
 
@@ -37,6 +39,10 @@ When reporting finished work:
 - Say what you did not test or verify.
 
 Don't narrate every file touched, restate the diff in prose, or present trivial and critical changes with the same emphasis. If a change is purely mechanical, say so in a few words.
+
+## Commits and pull requests
+- Show me the PR description and get my approval before creating or updating any PR.
+- Do not attribute work to Claude in commit messages or PR descriptions (no `Co-Authored-By` or "Generated with Claude Code" lines).
 
 ## Review and testing
 After implementing a piece of functionality, start a subagent with a fresh context window to check the implementation. Before writing tests, present the testing plan: a short, to-the-point description of exactly which functionality the tests will cover.
