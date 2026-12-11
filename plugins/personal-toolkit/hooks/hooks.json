@@ -9,6 +9,16 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Reminder (Brevity rule): answer first, minimal text, no filler. End with \"Heads-up:\" (important omissions, risks, unverified assumptions; never drop these) and \"Expand on request:\" (trimmed topics).'"
+          }
+        ]
+      }
     ]
   }
 }
